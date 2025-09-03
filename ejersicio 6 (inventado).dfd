@@ -1,0 +1,29 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+72
+"un conductor necesita saber cuanto  dinero de gasolina gasolina al mes"
+4
+1
+36
+" ingrese el  presio de la gasolina"
+5
+1
+1
+a
+6
+1
+1
+b
+4
+a*30
+4
+1
+43
+"el dinero gastado del mes es",b, "dolares"
+1

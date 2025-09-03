@@ -1,0 +1,31 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+53
+"si un articulo cuesta 80 y su presio aumenta un 25%"
+6
+2
+1
+a
+2
+80
+1
+b
+4
+0.25
+6
+1
+1
+x
+13
+(a*b)+(a/100)
+4
+1
+20
+"el resultado es ",x
+1

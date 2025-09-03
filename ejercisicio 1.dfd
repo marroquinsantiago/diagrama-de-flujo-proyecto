@@ -1,0 +1,31 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+106
+"en un mapa la distancia entre dos ciudades es de 7cm .si 1 cm en el mapa equivale a 50km en la realidad "
+6
+2
+1
+a
+2
+50
+1
+b
+1
+7
+6
+1
+1
+c
+3
+a*b
+4
+1
+52
+"la distancia real entre las dos ciudades es",c,"km"
+1
